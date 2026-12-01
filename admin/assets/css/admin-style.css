@@ -91,3 +91,403 @@
     background-color: #dc3545; 
     color: white;
 }
+
+/* ===== About Tab UI ===== */
+.rrp-about-container {
+    max-width: 1140px;
+    margin-top: 20px;
+}
+
+.rrp-about-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    padding: 30px 32px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 58%, #1d4ed8 100%);
+    border-radius: 14px;
+    border-bottom: 4px solid #f59e0b;
+    color: #ffffff;
+    margin-bottom: 22px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14);
+}
+
+.rrp-about-hero-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex: 1 1 560px;
+}
+
+.rrp-about-logo-wrap {
+    width: 84px;
+    height: 84px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 5px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.rrp-about-logo {
+    width: 72px;
+    height: 72px;
+    border-radius: 13px;
+    object-fit: cover;
+    display: block;
+}
+
+.rrp-about-hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.rrp-about-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.rrp-about-title {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.rrp-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.rrp-badge-version {
+    background: rgba(245, 158, 11, 0.24);
+    border: 1px solid rgba(251, 191, 36, 0.55);
+    color: #fef3c7;
+}
+
+.rrp-badge-free {
+    background: rgba(16, 185, 129, 0.24);
+    border: 1px solid rgba(110, 231, 183, 0.5);
+    color: #d1fae5;
+}
+
+.rrp-badge-gpl {
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #f1f5f9;
+}
+
+.rrp-about-tagline {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(241, 245, 249, 0.9);
+    max-width: 680px;
+}
+
+.rrp-about-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.rrp-about-hero-actions .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 15px;
+    height: auto;
+    line-height: 1.5;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.rrp-about-hero-actions .button .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+}
+
+.rrp-btn-hero-primary.button-primary {
+    background: #f59e0b;
+    border-color: #d97706;
+    color: #0f172a;
+}
+
+.rrp-btn-hero-primary.button-primary:hover,
+.rrp-btn-hero-primary.button-primary:focus {
+    background: #fbbf24;
+    border-color: #f59e0b;
+    color: #0f172a;
+}
+
+.rrp-btn-hero-secondary.button {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+}
+
+.rrp-btn-hero-secondary.button:hover,
+.rrp-btn-hero-secondary.button:focus {
+    background: rgba(255, 255, 255, 0.24);
+    border-color: rgba(255, 255, 255, 0.55);
+    color: #ffffff;
+}
+
+.rrp-about-section {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px 26px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.rrp-about-section h3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 14px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.rrp-about-section h3 .dashicons {
+    color: #2563eb;
+}
+
+.rrp-about-section p {
+    margin: 0;
+    line-height: 1.75;
+    color: #475569;
+    font-size: 14px;
+}
+
+.rrp-about-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.rrp-stat-chip {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 3px solid #2563eb;
+    border-radius: 9px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.rrp-stat-chip strong {
+    color: #1e3a8a;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.rrp-stat-chip span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.rrp-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+    gap: 12px;
+}
+
+.rrp-feature-item {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 13px 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+    transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.rrp-feature-item:hover {
+    transform: translateY(-2px);
+    border-color: #93c5fd;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.08);
+}
+
+.rrp-feature-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: #eff6ff;
+    color: #2563eb;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.rrp-feature-icon .dashicons {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}
+
+.rrp-developer-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 22px rgba(15, 23, 42, 0.06);
+}
+
+.rrp-developer-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #1e3a8a 100%);
+    padding: 28px 24px 24px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.rrp-developer-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: rgba(245, 158, 11, 0.18);
+    border: 1px solid rgba(251, 191, 36, 0.45);
+    color: #fde68a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.rrp-developer-badge .dashicons {
+    font-size: 15px;
+    width: 15px;
+    height: 15px;
+}
+
+.rrp-company-name {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.01em;
+}
+
+.rrp-company-desc {
+    margin: 0;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.rrp-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+    padding: 22px 24px 24px;
+    background: #f8fafc;
+}
+
+.rrp-contact-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top-width: 3px;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.rrp-contact-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08);
+}
+
+.rrp-contact-card.address { border-top-color: #6366f1; }
+.rrp-contact-card.email   { border-top-color: #10b981; }
+.rrp-contact-card.website { border-top-color: #2563eb; }
+.rrp-contact-card.phone   { border-top-color: #f59e0b; }
+
+.rrp-contact-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.rrp-contact-card.address .rrp-contact-icon { background: #eef2ff; color: #4f46e5; }
+.rrp-contact-card.email .rrp-contact-icon   { background: #ecfdf5; color: #059669; }
+.rrp-contact-card.website .rrp-contact-icon { background: #eff6ff; color: #1d4ed8; }
+.rrp-contact-card.phone .rrp-contact-icon   { background: #fffbeb; color: #d97706; }
+
+.rrp-contact-meta {
+    min-width: 0;
+    flex: 1;
+}
+
+.rrp-contact-card h4 {
+    margin: 0 0 4px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #64748b;
+}
+
+.rrp-contact-card a,
+.rrp-contact-card p {
+    margin: 0;
+    color: #0f172a;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+.rrp-contact-card a:hover {
+    color: #2563eb;
+    text-decoration: underline;
+}
+
+.rrp-about-footer {
+    text-align: center;
+    padding: 14px 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    color: #64748b;
+    font-size: 13px;
+}

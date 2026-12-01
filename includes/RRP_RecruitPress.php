@@ -19,7 +19,7 @@ class RRP_RecruitPress {
         if ( defined( 'RRP_PLUGIN_VERSION' ) ) {
             $this->version = RRP_PLUGIN_VERSION;
         } else {
-            $this->version = '26.12.01';
+            $this->version = '26.12.01.1';
         }
         $this->plugin_name = 'royal-recruitpress';
 

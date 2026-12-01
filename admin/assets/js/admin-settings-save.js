@@ -142,6 +142,12 @@ jQuery(document).ready(function($) {
                 $targetContent.removeClass('rrp-tab-content-hidden').addClass('rrp-tab-content-active');
             }
 
+            if (targetTab === 'about' || targetTab === 'shortcodes') {
+                $('.rrp-settings-submit-wrap').hide();
+            } else {
+                $('.rrp-settings-submit-wrap').show();
+            }
+
             // ৩. URL আপডেট
             if (history.replaceState) {
                 history.replaceState(null, null, url);

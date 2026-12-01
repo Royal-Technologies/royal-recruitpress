@@ -4,6 +4,12 @@ All notable changes to **Royal RecruitPress** will be documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), using the Royal Technologies date-based version scheme (`YY.MM.DD` / `YY.MM.DD.N`).
 
+## [26.12.01.1] - 2026-12-01
+### Improved
+- **About Tab UI (`admin/views/view-settings-tab-about.php`, `admin/assets/css/admin-style.css`):** Redesigned the Settings &rarr; About screen with a branded hero header, plugin icon, version/free/GPL badges, quick stats, feature grid, Royal Technologies company card, and 4 color-coded contact cards (`D - 408, Housing Estate, Kushtia -7000`, `info@royaltechbd.com`, `https://www.royaltechbd.com`, `01552333272`).
+- **GitHub README (`README.md`):** Updated with a centered banner + icon header, shields.io badges, capability matrix table, plugin file tree, and a styled Developer & Contact section.
+- **Settings UX (`admin/views/view-settings.php`, `admin/assets/js/admin-settings-save.js`):** Sanitized the `tab` query parameter and automatically hid the Save Settings button on informational tabs (`About` and `Shortcodes`).
+
 ## [26.12.01] - 2026-12-01
 ### Added
 - **100% Free & Open-Source Release:** Removed domain license validation, lock screen menu gating, and `royal_job_post` CPT license restrictions so all features work out of the box.

@@ -131,7 +131,7 @@ class Royal_RecruitPress_Updater {
         }
 
         $plugin_data = get_plugin_data( $this->plugin_file, false, false );
-        return ! empty( $plugin_data['Version'] ) ? (string) $plugin_data['Version'] : '26.12.01';
+        return ! empty( $plugin_data['Version'] ) ? (string) $plugin_data['Version'] : '26.12.01.1';
     }
 
     /**

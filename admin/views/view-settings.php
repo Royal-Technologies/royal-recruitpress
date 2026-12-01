@@ -1,6 +1,6 @@
 <?php
 
-$current_tab = $_GET['tab'] ?? 'general';
+$current_tab = isset( $_GET['tab'] ) ? sanitize_key( wp_unslash( $_GET['tab'] ) ) : 'general';
 
 // Define the list of tabs and their
 $tabs = array(
@@ -55,7 +55,8 @@ $base_url = admin_url( 'admin.php?page=royalrecruitpress_settings' );
             }
         ?>
         
-        <p class="submit">
+        <?php $is_info_tab = in_array( $current_tab, array( 'shortcodes', 'about' ), true ); ?>
+        <p class="submit rrp-settings-submit-wrap"<?php echo $is_info_tab ? ' style="display:none;"' : ''; ?>>
             <input type="submit" name="submit" id="rrp-save-settings-btn-bottom" class="button button-primary" value="<?php esc_attr_e( 'Save Settings', 'royal-recruitpress' ); ?>">
         </p>
 

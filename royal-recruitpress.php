@@ -4,7 +4,7 @@
  * Plugin URI:          https://github.com/Royal-Technologies/royal-recruitpress
  * Update URI:          https://github.com/Royal-Technologies/royal-recruitpress
  * Description:         A complete, 100% free recruitment management system for WordPress with job postings, customizable application forms, PDF CV generation, and analytics.
- * Version:             26.12.01
+ * Version:             26.12.01.1
  * Requires at least:   5.8
  * Tested up to:        6.7
  * Requires PHP:        7.4
@@ -39,7 +39,7 @@ if ( ! defined( 'RRP_PLUGIN_VERSION' ) ) {
     if ( ! empty( $plugin_data['version'] ) ) {
         define( 'RRP_PLUGIN_VERSION', $plugin_data['version'] );
     } else {
-        define( 'RRP_PLUGIN_VERSION', '26.12.01' );
+        define( 'RRP_PLUGIN_VERSION', '26.12.01.1' );
     }
 }
 
