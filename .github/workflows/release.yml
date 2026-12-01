@@ -1,0 +1,74 @@
+name: Build & Release WordPress Plugin
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build & Publish Release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Extract Plugin Version
+        id: get_version
+        run: |
+          VERSION=$(sed -n 's/^[[:space:]]*\*[[:space:]]*Version:[[:space:]]*\([^[:space:]]*\).*/\1/Ip' royal-recruitpress.php | head -1 | tr -d '\r\n')
+          if [ -z "$VERSION" ]; then
+            echo "Error: Could not detect plugin version from royal-recruitpress.php"
+            exit 1
+          fi
+          echo "Detected version: $VERSION"
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+
+          if [ -n "$GITHUB_REF_NAME" ] && [[ "$GITHUB_REF_NAME" == v* ]]; then
+            echo "tag=$GITHUB_REF_NAME" >> $GITHUB_OUTPUT
+          else
+            echo "tag=v$VERSION" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Package Plugin (WordPress Standard Structure)
+        run: |
+          mkdir -p build_dir/royal-recruitpress
+
+          # Copy all plugin files except git/ci, local agent docs, and build artifacts
+          rsync -av --exclude='.git*' \
+                    --exclude='.github*' \
+                    --exclude='AGENTS.md' \
+                    --exclude='GEMINI.md' \
+                    --exclude='INSTRUCTIONS.md' \
+                    --exclude='.agents*' \
+                    --exclude='build_dir' \
+                    --exclude='dist' \
+                    --exclude='package' \
+                    --exclude='scratch' \
+                    --exclude='scripts' \
+                    --exclude='*.zip' \
+                    --exclude='*.bat' \
+                    ./ build_dir/royal-recruitpress/
+
+          cd build_dir
+          zip -r ../royal-recruitpress.zip royal-recruitpress/
+          cd ..
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.get_version.outputs.tag }}
+          name: Royal RecruitPress v${{ steps.get_version.outputs.version }}
+          files: royal-recruitpress.zip
+          make_latest: true
+          generate_release_notes: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

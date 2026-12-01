@@ -1,0 +1,22 @@
+{
+    "version": "26.12.01",
+    "homepage": "https://github.com/Royal-Technologies/royal-recruitpress",
+    "download_url": "https://github.com/Royal-Technologies/royal-recruitpress/releases/latest/download/royal-recruitpress.zip",
+    "requires": "5.8",
+    "tested": "6.7",
+    "requires_php": "7.4",
+    "last_updated": "2026-12-01",
+    "banners": {
+        "low": "https://raw.githubusercontent.com/Royal-Technologies/royal-recruitpress/main/assets/images/royal-recruitpress-772x250.jpg",
+        "high": "https://raw.githubusercontent.com/Royal-Technologies/royal-recruitpress/main/assets/images/royal-recruitpress-1544x500.jpg"
+    },
+    "icons": {
+        "1x": "https://raw.githubusercontent.com/Royal-Technologies/royal-recruitpress/main/assets/images/royal-recruitpress-icon-128x128.png",
+        "2x": "https://raw.githubusercontent.com/Royal-Technologies/royal-recruitpress/main/assets/images/royal-recruitpress-icon-256x256.png"
+    },
+    "sections": {
+        "description": "<p><strong>Royal RecruitPress</strong> is a 100% free, open-source WordPress recruitment and applicant tracking plugin by Royal Technologies featuring custom job postings with application deadlines, a configurable multi-section application form shortcode, automated Dompdf CV generation across 4 templates, hiring stage management, and email notifications.</p>",
+        "installation": "<ol><li>Download <code>royal-recruitpress.zip</code> from <a href=\"https://github.com/Royal-Technologies/royal-recruitpress/releases\" target=\"_blank\">GitHub Releases</a>.</li><li>Go to <strong>WordPress Admin &rarr; Plugins &rarr; Add New &rarr; Upload Plugin</strong> and upload the zip file.</li><li>Activate the plugin, create job postings under <strong>Royal RecruitPress &rarr; Job Posts</strong>, and configure fields, templates, and email recipients under <strong>Royal RecruitPress &rarr; Settings</strong>.</li><li>Embed the application form on any page using <code>[rrp_application_form]</code>.</li></ol>",
+        "changelog": "<ul>\n\t<li><strong>26.12.01</strong> (2026-12-01)<ul>\n\t\t<li><strong>Feature:</strong> Converted Royal RecruitPress into a 100% free and open-source plugin by removing license activation locks and gating across admin menus and the <code>royal_job_post</code> custom post type.</li>\n\t\t<li><strong>Feature:</strong> Added native GitHub Releases auto-updater (<code>includes/updater.php</code> &amp; <code>royal-recruitpress.json</code>) supporting WordPress automatic updates, manual \"Check for Updates\" action link, extracted folder normalization, and the \"View Details\" modal from <code>Royal-Technologies/royal-recruitpress</code>.</li>\n\t\t<li><strong>Feature:</strong> Added custom plugin icon (<code>128x128</code>, <code>256x256</code>) and banner (<code>772x250</code>, <code>1544x500</code>) branding assets under <code>assets/images/</code> plus automated GitHub Actions release packaging (<code>.github/workflows/release.yml</code>).</li>\n\t\t<li><strong>Improvement:</strong> Added <code>Update URI</code> header, dynamic <code>RRP_PLUGIN_VERSION</code> sync, text domain loading on <code>init</code>, updated the Settings About tab with plugin version &amp; GitHub repository links, and added <code>readme.txt</code>, <code>CHANGELOG.md</code>, and <code>README.md</code>.</li>\n\t</ul></li>\n\t<li><strong>25.11.21</strong> (2025-11-21)<ul>\n\t\t<li><strong>Initial Release:</strong> Custom <code>royal_job_post</code> post type with deadline meta box, <code>[rrp_application_form]</code> shortcode with dynamic field visibility/requirement toggles, repeatable Education/Employment/Training/Certification/Reference sections, 200x200 photo crop &amp; CV upload, Dompdf PDF resume generation (4 templates), DataTables dashboard &amp; applicant status manager, and automated admin/applicant emails.</li>\n\t</ul></li>\n</ul>"
+    }
+}

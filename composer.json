@@ -1,0 +1,32 @@
+{
+    "name": "royaltechbd/royal-recruitpress",
+    "description": "A complete Recruit Management System for WordPress.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "S M Mehdi Akram",
+            "email": "your-email@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "dompdf/dompdf": "^2.0",
+        "phenx/php-svg-lib": "^0.5",
+        "phenx/php-font-lib": "^0.5",
+        "masterminds/html5": "^2.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "RoyalRecruitPress\\": "includes/",
+            "RoyalRecruitPress\\Admin\\": "admin/",
+            "RoyalRecruitPress\\Public\\": "public/",
+            "RoyalRecruitPress\\Ajax\\": "includes/ajax/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true
+        }
+    }
+}

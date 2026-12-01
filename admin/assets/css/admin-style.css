@@ -1,0 +1,93 @@
+.rrp-dashboard-widgets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.rrp-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-left: 4px solid #2271b1;
+    padding: 20px;
+    flex: 1;
+    min-width: 200px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+    border-radius: 3px;
+}
+.rrp-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    color: #646970;
+}
+.rrp-card .rrp-stat {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1d2327;
+}
+.rrp-table-container {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    padding: 15px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+
+.rrp-tab-content-hidden {
+    display: none;
+}
+
+#rrp-dashboard-stats-table_wrapper select,
+#rrp-applications-table_wrapper select {
+    width: 60px;
+}
+
+.rrp-status-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: capitalize;
+    min-width: 80px;
+    text-align: center;
+}
+
+.rrp-status-applied,
+.rrp-status-interview,
+.rrp-status-shortlisted,
+.rrp-status-hired,
+.rrp-status-rejected {
+    padding: 5px 8px; 
+    border-radius: 4px; 
+    font-weight: bold; 
+    width: 100px;
+}
+
+.rrp-status-applied { 
+    background-color: #ffc107; 
+    color: #333;
+}
+
+.rrp-status-interview { 
+    background-color: #09cdf0; 
+    color: white;
+}
+
+
+.rrp-status-shortlisted { 
+    background-color: #2e57b9; 
+    color: white;
+}
+
+
+.rrp-status-hired { 
+    background-color: #28a745; 
+    color: white;
+}
+
+.rrp-status-rejected { 
+    background-color: #dc3545; 
+    color: white;
+}
