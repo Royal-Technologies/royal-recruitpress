@@ -5,7 +5,7 @@ Tags: recruitment, job board, career, application form, resume pdf
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 26.12.01.1
+Stable tag: 26.12.24
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -49,6 +49,9 @@ Add the shortcode `[rrp_application_form]` to any WordPress page or post.
 Yes. The built-in updater checks `https://github.com/Royal-Technologies/royal-recruitpress` for new releases and supports WordPress native automatic updates plus a manual "Check for Updates" link on the Plugins screen.
 
 == Changelog ==
+
+= 26.12.24 =
+* Improvement: Updated About page to use the centralized Royal Hub Showcase client with 24h caching, offline fallback, live stats (26+ plugins, 13+ Laravel suites), promo banner support, and updated brand hero layout.
 
 = 26.12.01.1 =
 * Improvement: Redesigned the Settings -> About tab with a modern Royal Technologies hero header, feature grid, quick stats, and company contact cards (D - 408, Housing Estate, Kushtia -7000, info@royaltechbd.com, https://www.royaltechbd.com, 01552333272), plus a matching GitHub README.md layout.
